@@ -1,0 +1,6 @@
+{
+  "name": "MyTasks – Personal Productivity Manager",
+  "description": "A cozy, distraction-free personal task manager with focus timer, monthly calendar, and live productivity analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
